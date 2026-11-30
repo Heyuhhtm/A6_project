@@ -1,0 +1,14 @@
+A6 PROJECT SUBMISSION
+Student: Uttam Kumar Gupta
+Enrollment No.: 24TEC2CS
+Programme: B.Tech Computer Science & Engineering
+Semester: V
+Section: B
+Batch: 2024–2028
+University: Vivekananda Global University, Jaipur
+
+Projects:
+1. DAA — Algorithm Visualizer and Performance Analyzer
+2. CN — Department Network Design and Simulation
+3. ML — Student Performance Prediction Using Supervised Machine Learning
+4. AI — AI-Powered Student Assistance System
