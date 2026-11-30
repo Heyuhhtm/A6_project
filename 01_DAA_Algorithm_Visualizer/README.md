@@ -2,15 +2,13 @@
 
 **Course alignment:** Stanford Online / Coursera — *Divide and Conquer, Sorting and Searching, and Randomized Algorithms*.
 
-## Problem
-Students often understand algorithm definitions but find it difficult to visualize how data changes during execution. This application shows sorting and searching states.
-
 ## Features
-- Merge Sort, Quick Sort and Insertion Sort.
-- Linear Search and Binary Search.
-- Step-by-step state display.
-- Input validation and complexity reference.
-- Before/after visualization.
+- **6 Sorting Algorithms:** Merge Sort, Quick Sort (Last, First, Median-of-Three, and Random pivot strategies), Heap Sort, Insertion Sort, Selection Sort, and Bubble Sort.
+- **3 Searching Algorithms:** Linear Search, Binary Search, and Jump Search.
+- **Interactive Step Scrubber:** Color-coded bar visualization (`Unprocessed`, `Active Range`, `Pivot/Midpoint`, `Sorted/Found`), live comparison/write counters, and complete step trace table.
+- **Empirical Benchmark:** Head-to-head runtime and operation-count plots across input distributions (`Random`, `Nearly Sorted`, `Reverse Sorted`, `Many Duplicates`).
+- **Graph Lab:** Interactive BFS, DFS, and Dijkstra shortest-path traversal with NetworkX path highlighting.
+- **Complexity & Recurrence Reference:** Big-O bounds, stability, space complexity, and divide-and-conquer recurrences.
 
 ## Run
 ```bash
@@ -28,4 +26,4 @@ streamlit run app.py
 | DAA-05 | `3, 8, 5`, search 10 | Not found |
 
 ## Limitation
-This is an educational visualizer, not a formal benchmarking suite. The Quick Sort implementation uses the last element as pivot and therefore demonstrates the quadratic worst case on some inputs.
+Educational visualizer and operation counter; browser/Python wall-clock timings depend on machine load and interpreter overhead.

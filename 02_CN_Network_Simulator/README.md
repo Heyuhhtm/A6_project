@@ -2,31 +2,18 @@
 
 **Course alignment:** Google / Coursera — *The Bits and Bytes of Computer Networking*.
 
-## Problem
-A department needs organized connectivity for faculty, labs, administration and student Wi-Fi. A flat network can be harder to manage and secure.
-
-## Proposed design
-A hierarchical star topology connects access switches and a wireless access point to a core switch and firewall. Five illustrative VLANs separate user groups.
-
 ## Features
-- Interactive topology visualization.
-- VLAN and IPv4 subnet plan.
-- CIDR subnet calculator.
-- Simulated packet path and example access-control policy.
-- Allowed/blocked decision display.
+- **Hierarchical Campus Topology:** Layered Core/Access/Wireless diagram with 5 segmented VLANs (`Faculty`, `Computer Lab`, `Administration`, `Student Wi-Fi`, `Network Management`).
+- **IPv4 CIDR Inspector:** Network, broadcast, wildcard mask, binary netmask, usable host range, and RFC 1918 scope check.
+- **VLSM Subnet Allocator:** Automated largest-first non-overlapping subnetting from a base CIDR block with utilization percentages.
+- **Stateful Packet Tracer & Editable ACL Engine:** Ordered priority firewall ACL table with hop-by-hop encapsulation trace and green/red path highlighting on the topology graph.
+- **Protocol & Delay Lab:** Step-by-step walkthroughs for TCP 3-Way Handshake, DHCP DORA, and ARP Resolution plus transmission/propagation RTT modeling.
 
 ## Run
 ```bash
 pip install -r ../requirements.txt
 streamlit run app.py
 ```
-
-## Demonstration
-1. Inspect the five VLANs and their private subnets.
-2. Calculate `192.168.20.0/24`; explain network, broadcast and usable host addresses.
-3. Simulate Student Wi-Fi to Internet (allowed).
-4. Simulate Student Wi-Fi to Network Management (blocked).
-5. Explain why segmentation and least privilege matter.
 
 ## Test cases
 | Test | Source | Destination / Service | Expected |
@@ -38,4 +25,4 @@ streamlit run app.py
 | CN-05 | Administration | Faculty | Allowed |
 
 ## Limitation
-The tool models logical network behaviour. It does not send real packets, configure switches, enforce real firewall rules or represent VGU's actual network.
+Models logical network behaviour only. It does not send real packets, configure switches, enforce real firewall rules, or represent VGU's actual network.
